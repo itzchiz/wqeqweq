@@ -1,0 +1,107 @@
+/* Make everything pinkkkuhhhhh */
+:root {
+    --pink-dark: #b45c7a;    /* headings and navbar */
+    --pink-main: #c77c99;    /* buttons */
+    --pink-hover: #ad5f7d;   /* button hover */
+    --pink-light: #fce8ef;   /* page background */
+    --pink-border: #e7c3d1;  /* borders */
+    --card-bg: #fffafd;      /* card background */
+    --text-color: #593b48;   /* main text */
+}
+
+/* establish base styles and font cus i like serifs*/
+body {
+    background-color: var(--pink-light);
+    color: var(--text-color);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+h1, h2, h3 {color: var(--pink-dark);}
+
+/* Navbar */
+.site-navbar {
+    background-color: var(--pink-dark);}
+
+.site-navbar .navbar-brand,
+.site-navbar .nav-link {
+    color: white;
+}
+
+.site-navbar .nav-link:hover {
+    color: var(--pink-border);}
+
+.site-navbar .nav-link.active {
+    color: white;
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
+
+.content-box {
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--pink-border);
+    border-radius: 10px;
+}
+
+/* A wider card for the Meet the Creator page */
+.content-box.wide {
+    max-width: 700px;
+}
+
+.subtitle {
+    color: #896b78;
+    margin-bottom: 25px;
+}
+
+/* 5. Form fields and buttons */
+.form-control {
+    border-color: var(--pink-border);
+}
+
+.form-control:focus {
+    border-color: var(--pink-main);
+    box-shadow: 0 0 0 0.2rem rgba(199, 124, 153, 0.25);
+}
+
+.btn-custom {
+    background-color: var(--pink-main);
+    color: white;
+    border: none;
+}
+
+.btn-custom:hover {
+    background-color: var(--pink-hover);
+    color: white;
+}
+
+/* 6. Result area (where Python shows its answers) */
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: white;
+    border: 1px solid var(--pink-border);
+    border-radius: 8px;
+}
+
+/* Small table used by the Element Checker */
+.result-table th {
+    width: 45%;
+    color: var(--pink-dark);
+}
+
+/* 7. Footer */
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    color: #896b78;
+    font-size: 0.9rem;
+}
+
+/* 8. Meet the Creator extras */
+.quote-box {
+    border-left: 4px solid var(--pink-main);
+    padding-left: 15px;
+    font-style: italic;
+}
